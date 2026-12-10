@@ -1,4 +1,4 @@
-# DATA CARD — Arabic Sign Language Number Recognition
+# DATA CARD —  Sign Language Number Recognition
 
 **Version:** 1.0  **Date:** December 10, 2026  **Course:** CpE 433 — Computer Vision  **Institution:** Kuwait University
 **Notebook:** `numerical_recognition.ipynb`
